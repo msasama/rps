@@ -1,0 +1,31 @@
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color:blueviolet;
+    color:orange;
+}
+.names,.scores{
+    display: flex;
+    justify-content:center;
+    gap:160px;
+}
+.scores{
+    margin-bottom: 50px;
+}
+
+.btns{
+    display: flex;
+    gap:30px;
+}
+button{
+    width: 100px;
+    height:40px;
+    background-color: blueviolet;
+    color: orange;
+    border-width: 3px;
+    border-color: orange;
+    cursor: pointer;
+}
